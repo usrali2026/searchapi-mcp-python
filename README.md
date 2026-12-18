@@ -24,7 +24,7 @@ A small community-built [Model Context Protocol](https://modelcontextprotocol.io
 ## Local setup
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/searchapi-mcp-python.git
+git clone https://github.com/usrali2026/searchapi-mcp-python.git
 cd searchapi-mcp-python
 
 python3 -m venv .venv
